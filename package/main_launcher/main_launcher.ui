@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk+" version="3.20"/>
+  <object class="GtkWindow" id="main_window">
+    <property name="title">ShredOS</property>
+    <property name="default_width">800</property>
+    <property name="default_height">600</property>
+    <child>
+      <object class="GtkBox" id="vbox">
+        <property name="orientation">vertical</property>
+        <property name="spacing">20</property>
+        <property name="halign">center</property>
+        <property name="valign">center</property>
+
+        <!-- Heading -->
+        <child>
+          <object class="GtkLabel" id="heading_label">
+            <property name="label">Welcome to ShredOS</property>
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+          </object>
+        </child>
+
+        <!-- Description -->
+        <child>
+          <object class="GtkLabel" id="desc_label">
+            <property name="label">Which type of erase would you like to perform?</property>
+            <property name="halign">center</property>
+            <property name="valign">center</property>
+          </object>
+        </child>
+
+        <!-- SSD Button -->
+        <child>
+          <object class="GtkButton" id="ssd_button">
+            <property name="label">SSD</property>
+          </object>
+        </child>
+
+        <!-- HDD Button -->
+        <child>
+          <object class="GtkButton" id="hdd_button">
+            <property name="label">HDD</property>
+          </object>
+        </child>
+
+      </object>
+    </child>
+  </object>
+</interface>
